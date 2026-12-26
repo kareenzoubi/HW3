@@ -6,7 +6,7 @@ package il.ac.tau.cs.software1.polynomial;
 public class Polynomial {
 	private double[] coefficients;
 	public Polynomial() {
-		this.coefficients = new double[] {0.0}
+		this.coefficients = new double[] {0.0};
 	}
 
 	/*
@@ -19,7 +19,7 @@ public class Polynomial {
 	public Polynomial(double[] coefficients) {
 		this.coefficients = new double[coefficients.length];
 		for(int i=0 ; i < coefficients.length; i++){
-			this coefficient[i] = coefficients[i]
+			this coefficient[i] = coefficients[i];
 		}
 		
 	}
