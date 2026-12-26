@@ -19,7 +19,7 @@ public class Polynomial {
 	public Polynomial(double[] coefficients) {
 		this.coefficients = new double[coefficients.length];
 		for(int i=0 ; i < coefficients.length; i++){
-			this coefficient[i] = coefficients[i];
+			this.coefficients[i] = coefficients[i];
 		}
 		
 	}
