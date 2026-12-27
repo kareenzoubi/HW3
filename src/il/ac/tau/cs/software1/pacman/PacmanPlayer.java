@@ -15,9 +15,7 @@ public class PacmanPlayer extends PacmanGameObject {
 	protected int score = 0;
 
 
-	// TODO (Question 12): remove this field. The InventoryComponent should be added to the
-	// player like any other component, and looked up when it is needed.
-	\\private InventoryComponent inventoryComponent = new InventoryComponent();
+	
 
 	public PacmanPlayer(PacmanGridComponent initialPosition) {
 		super(initialPosition);

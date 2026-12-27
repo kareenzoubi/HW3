@@ -16,7 +16,7 @@ public class A {
 		new B(b, "");
 		
 	}
-s
+
 	public void printA2() {
 		 B.foo(this.b);
 	}
