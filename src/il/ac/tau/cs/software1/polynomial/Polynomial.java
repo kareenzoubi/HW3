@@ -29,7 +29,7 @@ public class Polynomial {
 	 * The degree of the zero polynomial is 0.
 	 */
 	public int getDegree() {
-		for (int i= thid.coefficients.length - 1; i>=0 ; i--){
+		for (int i= this.coefficients.length - 1; i>=0 ; i--){
 			if (this.coefficients[i] != 0){
 				return i;
 			}
