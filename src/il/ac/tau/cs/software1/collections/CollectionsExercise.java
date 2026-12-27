@@ -10,20 +10,23 @@ public class CollectionsExercise {
 	 * @pre: mapsList != null && mapsList.size() > 0
 	 * @post: the given list and the maps in it are not changed
 	 */
-	public static Map<Character, Integer> processDicts(List<Map<Character, Set<String>>> mapsList) { // Question 14
-		Map<Character, Integer> result = new java.util.HashMap<>();
-		for (Map<Character, Set<String>> map : mapsList) {
-			for (Map.Entry<Character, Set<String>> entry : map.entrySet()) {
-				Character key = entry.getKey();
-				Set<String> valueSet = entry.getValue();
-				counts.putIfAbsent(key,new java.util.HashMap<>());
-				Map<String,Integer> strCounts = counts.get(key);
+	public static Map<Character, Integer> processDicts(List>> mapsList) { // Question 14
+		Map<Character, Map<String, Integer>> counts = new java.util.HashMap<>();
 
-				for (String str : valueSet) {
-					strCounts.put(str, strCounts.getOrDefault(str, 0) + 1);
+		for (Map<Character, Set<String>> dict : mapsList) {
+			for (Map.Entry<Character, Set<String>> entry : dict.entrySet()) {
+				Character c = entry.getKey();
+				Set<String> strings = entry.getValue();
+
+				counts.putIfAbsent(c, new java.util.HashMap<>());
+				Map<String, Integer> strCounts = counts.get(c);
+
+				for (String s : strings) {
+					strCounts.put(s, strCounts.getOrDefault(s, 0) + 1);
 				}
 			}
 		}
+
 		Map<Character, Integer> result = new java.util.HashMap<>();
 		for (Map.Entry<Character, Map<String, Integer>> entry : counts.entrySet()) {
 			Character c = entry.getKey();
@@ -44,7 +47,7 @@ public class CollectionsExercise {
 	 * @pre: the numbers in lst are not negative
 	 * @post: lst is not changed
 	 */
-	public static List<Integer> weirdSort(List<Integer> lst, int p) { 
+	public static List<Integer> weirdSort(List<Integer> lst, int p) { // Question 15
 		List<Integer> result = new java.util.ArrayList<>(lst);
 		java.util.Collections.sort(result, new java.util.Comparator<Integer>() {
 			@Override
@@ -54,4 +57,4 @@ public class CollectionsExercise {
 		});
 		return result;
 	}
-}// Question 15
+}
