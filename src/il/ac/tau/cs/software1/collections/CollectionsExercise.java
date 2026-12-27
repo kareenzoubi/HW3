@@ -10,7 +10,7 @@ public class CollectionsExercise {
 	 * @pre: mapsList != null && mapsList.size() > 0
 	 * @post: the given list and the maps in it are not changed
 	 */
-	public static Map<Character, Integer> processDicts(List>> mapsList) { // Question 14
+	public static Map<Character, Integer> processDicts(List<Map<Character, Set<String>>> mapsList) { // Question 14
 		Map<Character, Map<String, Integer>> counts = new java.util.HashMap<>();
 
 		for (Map<Character, Set<String>> dict : mapsList) {
@@ -42,11 +42,7 @@ public class CollectionsExercise {
 		return result;
 	}
 
-	/*
-	 * @pre: p is a prime number
-	 * @pre: the numbers in lst are not negative
-	 * @post: lst is not changed
-	 */
+
 	public static List<Integer> weirdSort(List<Integer> lst, int p) { // Question 15
 		List<Integer> result = new java.util.ArrayList<>(lst);
 		java.util.Collections.sort(result, new java.util.Comparator<Integer>() {
